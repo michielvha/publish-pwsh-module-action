@@ -49,7 +49,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up PowerShell
-        uses: vhco-pro/setup-pwsh-action@27d0a8186cb5695302dd5879f4105f3993884fdf # v0.1.1
+        uses: vhco-pro/setup-pwsh-action@cd212e5dcf87f1023c3f558ad79b237de2b9f5de # v0.1.4
       - name: Register a local test repository
         shell: pwsh
         run: ./tests/Register-TestRepository.ps1 -Name e2e -Path "$env:RUNNER_TEMP/feed"
